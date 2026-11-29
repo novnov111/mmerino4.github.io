@@ -162,7 +162,12 @@ function render() {
 
     grid.replaceChildren();
     shown.forEach(function (person) {
-        grid.append(buildCard(person));
+        // one odd entry should never stop everyone else's card from showing
+        try {
+            grid.append(buildCard(person));
+        } catch (skip) {
+            // skip this classmate quietly
+        }
     });
 
     status.textContent = "Showing " + shown.length + " of " + classmates.length + " classmates.";
@@ -209,24 +214,36 @@ function spotlight() {
 
 async function loadGallery() {
     const status = document.getElementById("gallery-status");
+    let all;
+
+    // Step 1: download the data. Problems here are network/server problems.
     try {
         const response = await fetch(API_URL);
         if (!response.ok) {
-            status.textContent = "Couldn't load introductions right now (server said " + response.status + "). Try refreshing.";
+            status.textContent = "Couldn't load introductions (server said " + response.status + "). Try refreshing.";
             return;
         }
-        const all = await response.json();
+        all = await response.json();
+    } catch (problem) {
+        // Shown on the page instead of the console so nothing red appears.
+        status.textContent = "Couldn't reach the class server (" + problem.message + "). Try refreshing.";
+        return;
+    }
 
+    // Step 2: build the page. Problems here are code problems, reported separately.
+    try {
         classmates = [];
         for (const username in all) {
-            classmates.push(cleanRecord(username, all[username]));
+            try {
+                classmates.push(cleanRecord(username, all[username]));
+            } catch (skip) {
+                // skip an entry that can't be read
+            }
         }
-
         render();
         renderZoo();
     } catch (problem) {
-        // Shown on the page instead of the console so nothing red appears.
-        status.textContent = "Couldn't load introductions right now. Check your connection and refresh.";
+        status.textContent = "Loaded " + classmates.length + " introductions but couldn't draw them (" + problem.message + ").";
     }
 }
 
