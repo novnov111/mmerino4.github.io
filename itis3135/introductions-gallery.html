@@ -23,11 +23,11 @@
     <div data-include="components/header.html"></div>
 
     <!-- Div explanation: the header and footer divs are include slots filled by HTMLInclude.
-         The gallery-grid div is an empty container that introductions_gallery.js fills with one card per classmate,
+         The gallery-cards div is an empty container that introductions_gallery.js fills with one card per classmate,
          and the gallery-spotlight div is an empty target the script fills (with its own heading) when the spotlight button is clicked.
-         Class and id explanation: the gallery-host, gallery-heading, gallery-controls, gallery-spotlight, gallery-grid, gallery-roster, and gallery-zoo classes (plus gallery-field on the search controls, and gallery-card, gallery-name, gallery-nickname,
+         Class and id explanation: the gallery-host, gallery-heading, gallery-controls, gallery-spotlight, gallery-cards, gallery-roster, and gallery-zoo classes (plus gallery-field on the search controls, and gallery-card, gallery-name, gallery-nickname,
          gallery-quote, and gallery-updated, which the script puts on each card) are styling hooks
-         in introductions_gallery.css; each id (gallery-search, gallery-sort, gallery-grid, and so on) pairs a label with its input
+         in introductions_gallery.css; each id (gallery-search, gallery-sort, gallery-cards, and so on) pairs a label with its input
          or lets introductions_gallery.js find that element.
          No span elements are used. -->
 
@@ -70,7 +70,7 @@
 
         <section class="gallery-roster">
             <h3>Everyone</h3>
-            <div id="gallery-grid" class="gallery-grid"></div>
+            <div id="gallery-cards" class="gallery-cards"></div>
         </section>
 
         <section class="gallery-zoo">

@@ -135,9 +135,9 @@ function buildCard(person) {
     return card;
 }
 
-// Apply the search box + sort dropdown and redraw the grid.
+// Apply the search box + sort dropdown and redraw the cards.
 function render() {
-    const grid = document.getElementById("gallery-grid");
+    const cardBox = document.getElementById("gallery-cards");
     const status = document.getElementById("gallery-status");
     const query = document.getElementById("gallery-search").value.trim().toLowerCase();
     const sortBy = document.getElementById("gallery-sort").value;
@@ -161,11 +161,11 @@ function render() {
         return b.updated.localeCompare(a.updated);
     });
 
-    grid.replaceChildren();
+    cardBox.replaceChildren();
     shown.forEach(function (person) {
         // one odd entry should never stop everyone else's card from showing
         try {
-            grid.append(buildCard(person));
+            cardBox.append(buildCard(person));
         } catch (skip) {
             // skip this classmate quietly
         }
