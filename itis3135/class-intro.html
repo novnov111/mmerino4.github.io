@@ -1,52 +1,58 @@
+
+Introductions gallery
+ · HTML
+
+
 <!DOCTYPE html>
 <html lang="en">
-
+ 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+ 
     <title>Michael Merino's Midnight Mustang | ITIS3135 | Classmate Gallery</title>
-
+ 
     <link rel="stylesheet" href="styles/default.css">
     <link rel="stylesheet" href="styles/introductions_gallery.css">
     <link rel="icon" href="images/favicon.png" type="image/png">
-
+ 
     <!-- Standards checker must appear before the Accumulus script. -->
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
-
+ 
     <!-- Accumulus checker is the last script in the head. -->
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
-
+ 
 <body>
-
+ 
     <div data-include="components/header.html"></div>
-
+ 
     <!-- Div explanation: the header and footer divs are include slots filled by HTMLInclude.
          The gallery-grid div is an empty container that introductions_gallery.js fills with one card per classmate,
          and the gallery-spotlight div is an empty target the script fills (with its own heading) when the spotlight button is clicked.
-         Class and id explanation: the gallery-controls, gallery-spotlight, gallery-grid, gallery-roster, and gallery-zoo classes are styling hooks
+         Class and id explanation: the gallery-controls, gallery-spotlight, gallery-grid, gallery-roster, and gallery-zoo classes (plus gallery-card, gallery-nickname,
+         gallery-quote, and gallery-updated, which the script puts on each card) are styling hooks
          in introductions_gallery.css; each id (gallery-search, gallery-sort, gallery-grid, and so on) pairs a label with its input
          or lets introductions_gallery.js find that element.
          No span elements are used. -->
-
+ 
     <main>
-
+ 
         <h2>Classmate Gallery</h2>
-
+ 
         <p>
             Every classmate who submitted an introduction, pulled live from the
             <a href="https://intro-form.tommyhost.ing/">introduction form API</a>.
             Each card shows their picture, name, nickname, how they described
-            themselves (mascot adjective + animal), and a link to their site.
+            themselves (mascot adjective + animal), their favorite quote, and a link to their site.
         </p>
-
+ 
         <section class="gallery-controls" aria-label="Gallery controls">
             <h3>Find a Classmate</h3>
-
+ 
             <label for="gallery-search">Search by name or animal:</label>
             <input type="search" id="gallery-search" placeholder="e.g. Michael or Mustang">
-
+ 
             <label for="gallery-sort">Sort by:</label>
             <select id="gallery-sort">
                 <option value="newest">Most recently updated</option>
@@ -54,34 +60,34 @@
                 <option value="last">Last name (A–Z)</option>
                 <option value="animal">Animal (A–Z)</option>
             </select>
-
+ 
             <button type="button" id="gallery-spotlight-btn">Spotlight a random classmate</button>
         </section>
-
+ 
         <div id="gallery-spotlight" class="gallery-spotlight" aria-live="polite" hidden></div>
-
+ 
         <p id="gallery-status" aria-live="polite">Loading introductions…</p>
-
+ 
         <section class="gallery-roster">
             <h3>Everyone</h3>
             <div id="gallery-grid" class="gallery-grid"></div>
         </section>
-
+ 
         <section class="gallery-zoo">
             <h3>The Class Zoo</h3>
             <p>How many classmates picked each animal:</p>
             <ul id="gallery-zoo-list"></ul>
         </section>
-
+ 
     </main>
-
+ 
     <hr>
-
+ 
     <div data-include="components/footer.html"></div>
-
+ 
     <script src="scripts/HTMLInclude.min.js"></script>
     <script src="scripts/introductions_gallery.js"></script>
-
+ 
 </body>
-
+ 
 </html>
