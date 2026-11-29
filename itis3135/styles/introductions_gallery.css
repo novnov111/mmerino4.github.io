@@ -15,8 +15,14 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.5rem 1rem;
     margin: 1rem 0;
+}
+
+.gallery-controls label,
+.gallery-controls input,
+.gallery-controls select,
+.gallery-controls button {
+    margin: 0.25rem 0.5rem 0.25rem 0;
 }
 
 .gallery-controls h3 {
@@ -32,11 +38,14 @@
 }
 
 .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .gallery-card {
+    width: 220px;
+    margin: 0.5rem;
     border: 2px solid currentColor;
     border-radius: 10px;
     padding: 0.75rem;
@@ -49,9 +58,8 @@
 }
 
 .gallery-card img {
-    width: 100%;
-    max-width: 200px;
-    aspect-ratio: 1 / 1;
+    width: 200px;
+    height: 200px;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -85,5 +93,5 @@
 }
 
 .gallery-zoo ul {
-    columns: 3 160px;
+    column-count: 3;
 }
