@@ -1,50 +1,91 @@
- /* Layout for the introduction form only. Scoped to .form-panel, so it never touches the generated introduction page. */
+/* Layout only. Colors and fonts are inherited from your default.css,
+   so the page automatically matches the rest of your site. */
 
-.form-panel label {
-    display: block;
-    margin: 8px 0 4px;
+.gallery-host {
+    text-align: center;
+    margin: 1rem auto;
 }
 
-.form-panel input[type="text"],
-.form-panel input[type="url"],
-.form-panel input[type="date"],
-.form-panel textarea {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 6px;
-    font-family: inherit;
+.gallery-host img {
+    object-fit: cover;
+    border-radius: 10px;
 }
 
-.form-panel fieldset {
-    margin-bottom: 20px;
+.gallery-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin: 1rem 0;
 }
 
-.form-panel .course-row {
-    border-bottom: 1px solid #3d2b2b;
-    padding-bottom: 12px;
+.gallery-controls h3 {
+    flex-basis: 100%;
+    margin: 0;
 }
 
-.form-panel .course-row input {
-    margin-bottom: 6px;
+.gallery-controls input,
+.gallery-controls select,
+.gallery-controls button {
+    font: inherit;
+    padding: 0.3rem 0.5rem;
 }
 
-.form-panel .form-preview img {
-    max-width: 250px;
-    height: auto;
-    display: block;
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
-.form-panel .button-row {
-    margin: 15px 0;
+.gallery-card {
+    width: 220px;
+    margin: 0.5rem;
+    border: 2px solid currentColor;
+    border-radius: 10px;
+    padding: 0.75rem;
+    text-align: center;
+    transition: transform 0.15s ease;
 }
 
-.form-panel button {
-    margin-right: 8px;
-    padding: 6px 14px;
+.gallery-card:hover {
+    transform: translateY(-4px);
 }
 
-#output-area textarea {
-    width: 100%;
-    box-sizing: border-box;
-    font-family: monospace;
+.gallery-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-card h3 {
+    margin: 0.5rem 0 0.25rem;
+}
+
+.gallery-nickname {
+    font-style: italic;
+    margin: 0;
+}
+
+.gallery-quote {
+    margin: 0.5rem 0;
+    font-style: italic;
+}
+
+.gallery-quote p {
+    margin: 0.2rem 0;
+}
+
+.gallery-updated {
+    font-size: 0.85em;
+    opacity: 0.75;
+}
+
+.gallery-spotlight {
+    max-width: 320px;
+    margin: 0 auto 1.5rem;
+}
+
+.gallery-zoo ul {
+    columns: 3 160px;
 }
