@@ -83,6 +83,7 @@ function buildCard(person) {
     }
 
     const name = document.createElement("h3");
+    name.className = "gallery-name";
     name.textContent = person.fullName;
     card.append(name);
 
