@@ -1,10 +1,11 @@
-/* Midnight Mustang Mobile Detailing - site-wide styles.
+/* Midnight Mustang Detail Shop and Chess Lounge - site-wide styles.
    Night-sky theme: deep navy background, moon-gold and electric-blue accents.
    Written for Accumulus/CSSLint: plain hex colors only (no variables, rgba, or gradients),
    no ID selectors, each heading styled once, and simple class names. */
 
 body {
-    margin: 0;
+    max-width: 1200px;
+    margin: 0 auto;
     background-color: #0b1026;
     color: #e8ecf8;
     font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
@@ -30,7 +31,7 @@ header {
 }
 
 h1 {
-    margin: 0.25rem 0 0;
+    margin: 0.25rem 0;
     color: #f7c948;
     font-family: "Trebuchet MS", Arial, sans-serif;
     font-size: 2.2rem;
@@ -303,4 +304,28 @@ footer {
 
 footer p {
     margin: 0.3rem 0;
+}
+
+/* ---------- small screens (phones) ---------- */
+
+@media (max-width: 600px) {
+    main {
+        padding: 0.75rem 1rem 1.5rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 0.35rem auto;
+        max-width: 240px;
+    }
+
+    .packages li {
+        flex-basis: 100%;
+        max-width: none;
+    }
+
+    th,
+    td {
+        padding: 0.4rem 0.5rem;
+    }
 }
