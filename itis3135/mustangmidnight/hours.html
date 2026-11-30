@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Midnight Mustang | Hours &amp; Service Area</title>
+    <title>Midnight Mustang Cocoa &amp; Chess | Hours</title>
 
-    <link rel="stylesheet" href="styles/mustang.css">
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/favicon.png" type="image/png">
 
     <!-- Standards checker must appear before the Accumulus script. -->
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
@@ -19,71 +19,35 @@
 
 <body>
 
+    <!-- This div is the target where the shared header component is loaded. -->
     <div data-include="components/header.html"></div>
-
-    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
-         Class and id explanation: class="status" styles the open/closed banner, which scripts/mustang.js finds by id="open-status"
-         and recolors with status-open or status-closed. Each table row's data-day attribute (0 = Sunday) lets the script
-         add class="today" to the current day's row.
-         No span elements are used. -->
 
     <main>
 
-        <h2>Hours &amp; Service Area</h2>
-
-        <p id="open-status" class="status">Checking whether the van is out tonight&hellip;</p>
-
-        <p>
-            We start every shift at 7 PM and work into the early morning. Weekend nights run later because that's
-            when most people want their car ready for Saturday plans or Sunday church. Sundays are our night off.
-        </p>
-
-        <table>
-            <caption>Weekly schedule (Eastern Time)</caption>
-            <thead>
-                <tr><th scope="col">Night</th><th scope="col">Hours</th></tr>
-            </thead>
-            <tbody>
-                <tr data-day="1"><td>Monday</td><td>7:00 PM &ndash; 1:00 AM</td></tr>
-                <tr data-day="2"><td>Tuesday</td><td>7:00 PM &ndash; 1:00 AM</td></tr>
-                <tr data-day="3"><td>Wednesday</td><td>7:00 PM &ndash; 1:00 AM</td></tr>
-                <tr data-day="4"><td>Thursday</td><td>7:00 PM &ndash; 1:00 AM</td></tr>
-                <tr data-day="5"><td>Friday</td><td>7:00 PM &ndash; 3:00 AM</td></tr>
-                <tr data-day="6"><td>Saturday</td><td>7:00 PM &ndash; 3:00 AM</td></tr>
-                <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
-            </tbody>
-        </table>
+        <h2>Hours</h2>
 
         <figure>
-            <img src="images/moon-clock.svg" alt="Illustration of a clock face with a crescent moon, showing late-night hours" width="400" height="400">
-            <figcaption>Our day starts when yours ends.</figcaption>
+            <img src="images/hours-midnight-clock.svg" alt="A clock with both hands pointing straight up at midnight" width="600" height="360">
+            <figcaption>The cart is busiest right around midnight.</figcaption>
         </figure>
 
-        <section>
-            <h3>Where We Go</h3>
-            <p>
-                The van covers about 25 miles around Uptown Charlotte. If you're inside that circle, there's no travel fee.
-                Just outside it? Send us a message. We can usually make it work for a small surcharge.
-            </p>
-            <figure>
-                <img src="images/service-map.svg" alt="Stylized map showing a 25-mile service circle around Charlotte, including NoDa, University City, South End, Matthews, and Concord" width="640" height="400">
-                <figcaption>Our service radius around Charlotte.</figcaption>
-            </figure>
-            <ul>
-                <li>Uptown, South End, and Dilworth</li>
-                <li>NoDa, Plaza Midwood, and Elizabeth</li>
-                <li>University City and Harrisburg</li>
-                <li>Matthews, Mint Hill, and Pineville</li>
-                <li>Concord and Huntersville</li>
-            </ul>
-        </section>
+        <p>Midnight Mustang keeps night-owl hours. The cart opens as the sun goes down and stays out until the last game ends, which is usually well after midnight.</p>
+<table>
+<tr><th>Day</th><th>Hours</th></tr>
+<tr><td>Monday to Wednesday</td><td>Closed</td></tr>
+<tr><td>Thursday</td><td>8 pm to 1 am</td></tr>
+<tr><td>Friday</td><td>8 pm to 2 am</td></tr>
+<tr><td>Saturday</td><td>8 pm to 2 am</td></tr>
+<tr><td>Sunday</td><td>7 pm to 11 pm</td></tr>
+</table>
+<p>Hours may shift during exam weeks and holidays, so check back before you make the trip. These hours are part of the imaginary business and are not a real schedule.</p>
 
     </main>
 
+    <!-- This div is the target where the shared footer component is loaded. -->
     <div data-include="components/footer.html"></div>
 
-    <script src="../scripts/HTMLInclude.min.js"></script>
-    <script src="scripts/mustang.js"></script>
+    <script src="scripts/HTMLInclude.min.js"></script>
 
 </body>
 

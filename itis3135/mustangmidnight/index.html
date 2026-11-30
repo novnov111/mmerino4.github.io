@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Midnight Mustang | Night-Shift Car Detailing</title>
+    <title>Midnight Mustang Cocoa &amp; Chess | Home</title>
 
-    <link rel="stylesheet" href="styles/mustang.css">
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/favicon.png" type="image/png">
 
     <!-- Standards checker must appear before the Accumulus script. -->
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
@@ -19,73 +19,28 @@
 
 <body>
 
+    <!-- This div is the target where the shared header component is loaded. -->
     <div data-include="components/header.html"></div>
-
-    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
-         Class and id explanation: class="controls" centers the slideshow buttons (styles/mustang.css);
-         the ids testimonial-quote, testimonial-author, testimonial-count, prev-review, and next-review
-         let scripts/mustang.js find and update the testimonial slideshow.
-         No span elements are used. -->
 
     <main>
 
-        <h2>Night-Shift Car Detailing</h2>
-
-        <p>
-            Midnight Mustang is a mobile car-detailing van that works while the rest of Charlotte sleeps.
-            You park your car in the driveway, go to bed, and wake up to a vehicle that looks like it just
-            rolled off the showroom floor. No waiting rooms, no lost Saturdays, and no sitting in line at a car wash.
-        </p>
-
-        <p>
-            We bring our own water, power, and lighting, so all we need is a spot to park next to your car.
-            Every package is done by hand with products picked for working after dark, when the paint is cool
-            and nothing dries too fast or leaves spots.
-        </p>
+        <h2>Home</h2>
 
         <figure>
-            <img src="images/truck.svg" alt="Illustration of the Midnight Mustang detailing van parked under a full moon" width="640" height="360">
-            <figcaption>The Midnight Mustang van, ready for the night shift.</figcaption>
+            <img src="images/home-cocoa-cart-under-moon.svg" alt="A cocoa cart with an amber awning under a crescent moon" width="600" height="360">
+            <figcaption>The Midnight Mustang cart, open after dark.</figcaption>
         </figure>
 
-        <section>
-            <h3>How a Night with Us Works</h3>
-            <ol>
-                <li>Pick a package and <a href="booking.html">book a night</a> online.</li>
-                <li>Leave your car where we can reach it. Keys aren't needed for exterior-only packages.</li>
-                <li>We arrive after 7 PM, light up the work area, and get to it quietly.</li>
-                <li>You wake up to a clean car and a photo report on your phone.</li>
-            </ol>
-        </section>
-
-        <section>
-            <h3>What Night Owls Are Saying</h3>
-            <blockquote>
-                <p id="testimonial-quote">I left my truck covered in pollen at 10 PM and found it shining at 6 AM. I honestly thought someone swapped cars on me.</p>
-                <cite id="testimonial-author">Dana R., Plaza Midwood</cite>
-            </blockquote>
-            <p class="controls">
-                <button type="button" id="prev-review">&larr; Previous</button>
-                <button type="button" id="next-review">Next &rarr;</button>
-            </p>
-            <p id="testimonial-count" class="controls">Review 1 of 5</p>
-        </section>
-
-        <section>
-            <h3>Ready for a Shine?</h3>
-            <p>
-                Browse the full <a href="services.html">menu of packages</a>, from a quick Moonlight Rinse to the
-                Full Moon Detail, and use the quote builder to see your price before you book.
-                Check <a href="hours.html">our hours and service area</a> to see if the van is out tonight.
-            </p>
-        </section>
+        <p>Welcome to <strong>Midnight Mustang Cocoa &amp; Chess</strong>, the little cart that serves hot chocolate and a chessboard to anyone still awake after dark. This is an imaginary business, but everything about it is built to feel real: a short menu, honest hours, and a place to sit and think your next move.</p>
+<p>Every cup is made by hand from a menu of just six cocoas, so there is never a long line and never a hard choice. Pick a cup, pull up a stool, and challenge a stranger or a friend to a game. The boards are free with any drink.</p>
+<p>New here? Start with the <a href="menu.html">menu</a>, check the <a href="hours.html">hours</a>, or read <a href="order.html">how to order</a>.</p>
 
     </main>
 
+    <!-- This div is the target where the shared footer component is loaded. -->
     <div data-include="components/footer.html"></div>
 
-    <script src="../scripts/HTMLInclude.min.js"></script>
-    <script src="scripts/mustang.js"></script>
+    <script src="scripts/HTMLInclude.min.js"></script>
 
 </body>
 
