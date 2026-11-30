@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Midnight Mustang | Book Your Detail</title>
+
+    <link rel="stylesheet" href="styles/mustang.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Standards checker must appear before the Accumulus script. -->
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <!-- Accumulus checker is the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
+         Class and id explanation: class="controls" centers the submit button and class="confirmation" styles the
+         booking summary (styles/mustang.css). The form ids pair each label with its input and let scripts/mustang.js
+         build the time slots for the chosen night (booking-date, booking-time, booking-note) and show the summary
+         in id="booking-confirmation" after the form is sent.
+         No span elements are used. -->
+
+    <main>
+
+        <h2>Book Your Detail</h2>
+
+        <p>
+            Booking takes about a minute. Tell us who you are, what you drive, and which night works for you,
+            and we'll text you to confirm. You don't need to be awake when we arrive. Just make sure the car is somewhere we can reach.
+        </p>
+
+        <p>
+            Start times depend on the night: we take bookings until two hours before closing so every car gets
+            the time it needs. Sunday is our night off, so it can't be picked.
+        </p>
+
+        <figure>
+            <img src="images/calendar.svg" alt="Illustration of a calendar page with one night circled for a booking" width="400" height="360">
+            <figcaption>Pick a night, and we'll handle the rest.</figcaption>
+        </figure>
+
+        <form id="booking-form">
+            <fieldset>
+                <legend>About you</legend>
+                <label for="customer-name">Name</label>
+                <input type="text" id="customer-name" name="customerName" required>
+
+                <label for="customer-phone">Phone (for your confirmation text)</label>
+                <input type="tel" id="customer-phone" name="customerPhone" placeholder="704-555-0123" required>
+
+                <label for="customer-email">Email</label>
+                <input type="email" id="customer-email" name="customerEmail" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your vehicle</legend>
+                <label for="vehicle-model">Year, make, and model</label>
+                <input type="text" id="vehicle-model" name="vehicleModel" placeholder="2018 Ford Mustang" required>
+
+                <label for="booking-package">Package</label>
+                <select id="booking-package" name="bookingPackage">
+                    <option>Moonlight Rinse</option>
+                    <option selected>Midnight Wash &amp; Wax</option>
+                    <option>Eclipse Interior</option>
+                    <option>Full Moon Detail</option>
+                    <option>Starlight Ceramic Seal</option>
+                    <option>Night Rider Motorcycle Shine</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>When and where</legend>
+                <label for="booking-date">Night</label>
+                <input type="date" id="booking-date" name="bookingDate" required>
+
+                <label for="booking-time">Start time</label>
+                <select id="booking-time" name="bookingTime" required>
+                    <option value="">Pick a night first</option>
+                </select>
+                <p id="booking-note">Choose a night to see open start times.</p>
+
+                <label for="booking-address">Where the car will be parked</label>
+                <input type="text" id="booking-address" name="bookingAddress" placeholder="Street address" required>
+
+                <label for="booking-notes">Anything we should know? (optional)</label>
+                <textarea id="booking-notes" name="bookingNotes" rows="3" cols="40"></textarea>
+            </fieldset>
+
+            <p class="controls"><button type="submit">Request My Night</button></p>
+        </form>
+
+        <section id="booking-confirmation" class="confirmation" hidden>
+            <h3>You're on the Schedule!</h3>
+            <p id="confirmation-text">Your booking details will appear here.</p>
+        </section>
+
+        <section>
+            <h3>Questions We Hear a Lot</h3>
+            <details>
+                <summary>Do I need to be home?</summary>
+                <p>No. For exterior packages we never need your keys. For interior work, you can leave the car unlocked or use a lockbox.</p>
+            </details>
+            <details>
+                <summary>What if it rains?</summary>
+                <p>We'll text you by 5 PM to move your booking to the next dry night at no charge.</p>
+            </details>
+            <details>
+                <summary>Will the lights bother my neighbors?</summary>
+                <p>Our work lights point down at the car, and every tool we use is battery powered and quiet.</p>
+            </details>
+            <details>
+                <summary>How do I pay?</summary>
+                <p>We send a payment link with your morning photo report, so you only pay once you've seen the result.</p>
+            </details>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/mustang.js"></script>
+
+</body>
+
+</html>

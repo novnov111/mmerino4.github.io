@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <title>Detailing tools: spray bottle, sponge, polisher, and bucket</title>
+  <rect width="640" height="320" fill="#070b1c"/>
+  <rect y="260" width="640" height="60" fill="#141b3a"/>
+  <rect x="70" y="140" width="70" height="120" rx="12" fill="#4cc9f0"/>
+  <rect x="85" y="110" width="40" height="34" fill="#1f2a5c"/>
+  <path d="M85 112 L60 112 L55 128 L85 128" fill="#1f2a5c"/>
+  <rect x="80" y="175" width="50" height="40" rx="4" fill="#0b1026"/>
+  <text x="105" y="200" font-family="Arial, sans-serif" font-size="12" fill="#f7c948" text-anchor="middle">SHINE</text>
+  <rect x="190" y="205" width="110" height="55" rx="14" fill="#f7c948"/>
+  <g fill="#e0b43c"><circle cx="215" cy="225" r="5"/><circle cx="245" cy="240" r="4"/><circle cx="270" cy="222" r="5"/><circle cx="285" cy="245" r="3"/></g>
+  <circle cx="420" cy="215" r="48" fill="#1f2a5c" stroke="#e8ecf8" stroke-width="6"/>
+  <circle cx="420" cy="215" r="14" fill="#4cc9f0"/>
+  <rect x="408" y="120" width="24" height="60" rx="8" fill="#e8ecf8"/>
+  <rect x="380" y="108" width="80" height="22" rx="10" fill="#e8ecf8"/>
+  <path d="M510 170 L590 170 L578 260 L522 260 Z" fill="#2a3570" stroke="#4cc9f0" stroke-width="4"/>
+  <path d="M510 170 Q550 120 590 170" fill="none" stroke="#e8ecf8" stroke-width="4"/>
+  <g fill="none" stroke="#e8ecf8" stroke-width="2"><circle cx="540" cy="150" r="9"/><circle cx="565" cy="135" r="6"/><circle cx="525" cy="125" r="5"/></g>
+  <circle cx="560" cy="60" r="28" fill="#f7c948"/>
+  <circle cx="572" cy="52" r="26" fill="#070b1c"/>
+</svg>

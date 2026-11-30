@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Midnight Mustang | Our Story</title>
+
+    <link rel="stylesheet" href="styles/mustang.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Standards checker must appear before the Accumulus script. -->
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <!-- Accumulus checker is the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
+         Class and id explanation: this page uses no page-specific classes or ids.
+         No span elements are used. -->
+
+    <main>
+
+        <h2>Our Story</h2>
+
+        <p>
+            Midnight Mustang started in a driveway at midnight. Our founder, Michael Merino, spent years working on
+            his own car late at night, after school and after work, when the street was quiet and the air was cool.
+            Friends started asking him to do their cars too, and the idea was born: why not make the night shift the whole business?
+        </p>
+
+        <p>
+            Before Midnight Mustang, Michael served in the Marine Corps, where he learned that attention to detail
+            isn't optional. That same standard goes into every car we touch: the door jambs, the wheel wells,
+            and the spots most car washes pretend aren't there.
+        </p>
+
+        <figure>
+            <img src="images/tools.svg" alt="Illustration of detailing tools: a spray bottle, a sponge, a polisher, and a bucket" width="640" height="320">
+            <figcaption>Simple tools, used carefully, every night.</figcaption>
+        </figure>
+
+        <section>
+            <h3>Why After Dark?</h3>
+            <p>
+                Working at night isn't just a gimmick. Direct sunlight heats up paint, which makes soap and wax dry
+                before they can be wiped off and leaves water spots behind. At night the paint stays cool, so every
+                product goes on and comes off the way it should.
+            </p>
+            <ul>
+                <li><strong>Your car is already parked:</strong> no driving across town or giving up your weekend.</li>
+                <li><strong>Cooler paint:</strong> better wax bonding and fewer streaks.</li>
+                <li><strong>Quiet equipment:</strong> our battery-powered tools won't wake the neighbors.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Our Promise</h3>
+            <p>
+                If anything we cleaned isn't right in the morning, send us a photo and we'll come back the next night
+                to fix it for free. We would rather lose a night of sleep than leave you with a car you're not proud of.
+            </p>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/mustang.js"></script>
+
+</body>
+
+</html>

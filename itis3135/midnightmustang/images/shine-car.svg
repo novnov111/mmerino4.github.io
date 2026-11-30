@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <title>A freshly detailed car sparkling at night</title>
+  <rect width="640" height="320" fill="#070b1c"/>
+  <rect y="250" width="640" height="70" fill="#141b3a"/>
+  <path d="M90 230 L110 185 Q130 175 170 172 L230 125 Q250 112 290 112 L400 112 Q440 112 470 140 L505 172 Q560 178 570 205 L575 230 Z" fill="#1f2a5c" stroke="#4cc9f0" stroke-width="4"/>
+  <path d="M245 130 Q258 122 290 122 L330 122 L330 170 L195 170 Z" fill="#4cc9f0" opacity="0.5"/>
+  <path d="M345 122 L398 122 Q430 122 455 145 L480 170 L345 170 Z" fill="#4cc9f0" opacity="0.5"/>
+  <path d="M150 190 Q300 180 520 192" fill="none" stroke="#e8ecf8" stroke-width="3" opacity="0.7"/>
+  <circle cx="190" cy="232" r="30" fill="#0b1026" stroke="#e8ecf8" stroke-width="6"/>
+  <circle cx="190" cy="232" r="9" fill="#f7c948"/>
+  <circle cx="475" cy="232" r="30" fill="#0b1026" stroke="#e8ecf8" stroke-width="6"/>
+  <circle cx="475" cy="232" r="9" fill="#f7c948"/>
+  <g fill="#f7c948">
+    <path d="M300 60 l6 18 18 6 -18 6 -6 18 -6 -18 -18 -6 18 -6z"/>
+    <path d="M470 80 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+    <path d="M130 110 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+    <path d="M560 140 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+  </g>
+</svg>
