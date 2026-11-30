@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Midnight Mustang | Night Detailing &amp; Chess Lounge</title>
+
+    <link rel="stylesheet" href="styles/mustang.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Standards checker must appear before the Accumulus script. -->
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <!-- Accumulus checker is the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
+         Class and id explanation: class="controls" centers the slideshow buttons (styles/mustang.css);
+         the ids testimonial-quote, testimonial-author, testimonial-count, prev-review, and next-review
+         let scripts/mustang.js find and update the testimonial slideshow.
+         No span elements are used. -->
+
+    <main>
+
+        <h2>Night Detailing &amp; Chess Lounge</h2>
+
+        <p>
+            Midnight Mustang is a car-detailing shop with a chess lounge built right in. Drop your car off in the
+            evening, grab a board and a hot drink in the lounge, and play a few games while we bring your paint
+            back to life. By the time you've finished your match, your car is ready to roll.
+        </p>
+
+        <p>
+            We open when most shops close, because that's when people actually have time. Come straight from work,
+            bring a friend you've been meaning to beat, or sit down with a regular you've never met. The lounge is
+            free for every detailing customer, and anyone else can get a lounge pass for five dollars.
+        </p>
+
+        <figure>
+            <img src="images/shop.svg" alt="Illustration of the Midnight Mustang shop at night, with a detail bay on the left and a chess lounge on the right" width="640" height="360">
+            <figcaption>The detail bay on the left, the chess lounge on the right.</figcaption>
+        </figure>
+
+        <section>
+            <h3>How a Night with Us Works</h3>
+            <ol>
+                <li>Pick a package and <a href="booking.html">book a drop-off time</a> online.</li>
+                <li>Hand us your keys at the front desk and head into the lounge.</li>
+                <li>Play chess, join a tournament, or watch the detail bay through the lounge window.</li>
+                <li>We text you when your car is ready, usually in about the length of a long game.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>What Our Regulars Are Saying</h3>
+            <blockquote>
+                <p id="testimonial-quote">I came in for a wash and wax and left with a clean car and my first tournament win. Best Friday night in months.</p>
+                <cite id="testimonial-author">Dana R., Plaza Midwood</cite>
+            </blockquote>
+            <p class="controls">
+                <button type="button" id="prev-review">&larr; Previous</button>
+                <button type="button" id="next-review">Next &rarr;</button>
+            </p>
+            <p id="testimonial-count" class="controls">Review 1 of 5</p>
+        </section>
+
+        <section>
+            <h3>Ready to Make Your Move?</h3>
+            <p>
+                Browse the <a href="services.html">detailing packages and lounge perks</a>, and use the quote builder
+                to see your price before you book. Check <a href="hours.html">our hours and weekly events</a> to plan your night.
+            </p>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/mustang.js"></script>
+
+</body>
+
+</html>

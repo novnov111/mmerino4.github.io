@@ -6,7 +6,7 @@
      1. Testimonial slideshow ........ index.html
      2. Live quote builder ........... services.html
      3. "Are we open?" banner ........ hours.html (plus today's row highlighted)
-     4. Booking time slots + summary . booking.html
+     4. Booking drop-off times + summary . booking.html
 
    Written with help from Claude (AI); every function was read through and tested on the site. */
 
@@ -55,11 +55,11 @@ function setupTestimonials() {
     }
 
     const reviews = [
-        { text: "I left my truck covered in pollen at 10 PM and found it shining at 6 AM. I honestly thought someone swapped cars on me.", author: "Dana R., Plaza Midwood" },
-        { text: "As a nurse on day shifts, I never had time to clean my car. Now it just happens while I sleep.", author: "Marcus T., University City" },
-        { text: "The Eclipse Interior got three years of dog hair out of my back seat. My dog is offended. I am thrilled.", author: "Priya S., Matthews" },
-        { text: "Quiet, quick, and they sent photos in the morning. My neighbors didn't even know they were there.", author: "Jordan L., South End" },
-        { text: "Booked the Full Moon Detail before selling my car and got $800 more than the first offer.", author: "Elena G., Concord" }
+        { text: "I came in for a wash and wax and left with a clean car and my first tournament win. Best Friday night in months.", author: "Dana R., Plaza Midwood" },
+        { text: "I work days, so a shop that opens at 7 PM is perfect. Two games of chess and my SUV looked brand new.", author: "Marcus T., University City" },
+        { text: "The Bishop Interior got three years of dog hair out of my back seat. The Monday lesson got me hooked on chess.", author: "Priya S., Matthews" },
+        { text: "Finally, a waiting room I don't want to leave. I've started booking details just to come play.", author: "Jordan L., South End" },
+        { text: "Won Checkmate & Wax and got a free ceramic coating. My car has never been this shiny, and neither has my ego.", author: "Elena G., Concord" }
     ];
 
     let currentIndex = 0;
@@ -161,12 +161,12 @@ function setupOpenStatus() {
     if (lastNight && hourNow + 24 < lastNight.close) {
         // still inside last night's shift (for example, 1:30 AM on a Saturday morning)
         isOpen = true;
-        message = "We're out on the road right now, until " + formatHour(lastNight.close) + ".";
+        message = "We're open right now, until " + formatHour(lastNight.close) + ". Boards are set up!";
     } else if (tonight && hourNow >= tonight.open) {
         isOpen = true;
-        message = "We're out on the road right now, until " + formatHour(tonight.close) + ".";
+        message = "We're open right now, until " + formatHour(tonight.close) + ". Boards are set up!";
     } else if (tonight) {
-        message = "The van heads out tonight at " + formatHour(tonight.open) + ".";
+        message = "We open tonight at " + formatHour(tonight.open) + ".";
     } else {
         message = "Sunday is our night off. We're back Monday at " + formatHour(WEEKLY_HOURS[1].open) + ".";
     }
@@ -184,8 +184,8 @@ function setupOpenStatus() {
 /* ------------------------------------------------------------------
    4. Booking form (booking.html)
    - Blocks past dates.
-   - Fills the start-time list based on the chosen night's hours
-     (last start is 2 hours before closing; Sundays have none).
+   - Fills the drop-off time list based on the chosen night's hours
+     (last drop-off is 2 hours before closing; Sundays have none).
    - On submit, shows a confirmation summary instead of leaving the page.
    ------------------------------------------------------------------ */
 function setupBookingForm() {
@@ -221,7 +221,7 @@ function setupBookingForm() {
 
         if (!date) {
             timeSelect.append(new Option("Pick a night first", ""));
-            note.textContent = "Choose a night to see open start times.";
+            note.textContent = "Choose a night to see open drop-off times.";
             return;
         }
 
@@ -232,7 +232,7 @@ function setupBookingForm() {
             return;
         }
 
-        timeSelect.append(new Option("Choose a start time", ""));
+        timeSelect.append(new Option("Choose a drop-off time", ""));
         for (let hour = hours.open; hour <= hours.close - 2; hour++) {
             const label = formatHour(hour) + (hour >= 24 ? " (after midnight)" : "");
             timeSelect.append(new Option(label, label));
@@ -258,8 +258,8 @@ function setupBookingForm() {
             "Thanks, " + document.getElementById("customer-name").value.trim() + "! " +
             "Your " + document.getElementById("booking-package").value + " for the " +
             document.getElementById("vehicle-model").value.trim() + " is requested for " +
-            nightName + " at " + timeSelect.value + ", at " +
-            document.getElementById("booking-address").value.trim() + ". " +
+            nightName + ", drop-off at " + timeSelect.value + ". " +
+            "Lounge plan: " + document.getElementById("lounge-plan").value + ". " +
             "We'll text " + document.getElementById("customer-phone").value.trim() +
             " to confirm. Your reference number is " + reference + ".";
 

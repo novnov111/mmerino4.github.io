@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Midnight Mustang | Our Story</title>
+
+    <link rel="stylesheet" href="styles/mustang.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Standards checker must appear before the Accumulus script. -->
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <!-- Accumulus checker is the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
+         Class and id explanation: this page uses no page-specific classes or ids.
+         No span elements are used. -->
+
+    <main>
+
+        <h2>Our Story</h2>
+
+        <p>
+            Midnight Mustang started with two things our founder, Michael Merino, does in his free time:
+            working on his car and playing chess. Most nights he was doing one or the other, and usually wishing
+            he had time for both. Eventually the idea clicked: build a place where the car gets taken care of while
+            you sit down for a good game.
+        </p>
+
+        <p>
+            Before Midnight Mustang, Michael served in the Marine Corps, where he learned that attention to detail
+            isn't optional. That same standard goes into every car we touch, from the door jambs to the wheel wells.
+            Chess taught him the other half: patience, and thinking a few moves ahead.
+        </p>
+
+        <figure>
+            <img src="images/tools.svg" alt="Illustration of detailing tools: a spray bottle, a sponge, a polisher, and a bucket" width="640" height="320">
+            <figcaption>Simple tools, used carefully, every night.</figcaption>
+        </figure>
+
+        <section>
+            <h3>Why Chess and Cars?</h3>
+            <p>
+                A good detail takes an hour or two, and nobody wants to spend that staring at a waiting-room TV.
+                Chess fills that time perfectly. It's social, it's free to learn, and a single game lasts about as long as a wash and wax.
+            </p>
+            <ul>
+                <li><strong>No wasted time:</strong> your car gets cleaned while you do something you enjoy.</li>
+                <li><strong>A real community:</strong> regulars, beginners, and car people all at the same tables.</li>
+                <li><strong>Evening hours:</strong> we open at 7 PM, after work and school are done.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Our Promise</h3>
+            <p>
+                If anything we cleaned isn't right, tell us before you drive off and we'll fix it on the spot, for free.
+                And if you've never played chess, ask at the front desk. Someone in the lounge will always teach you.
+            </p>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/mustang.js"></script>
+
+</body>
+
+</html>

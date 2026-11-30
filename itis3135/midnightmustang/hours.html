@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Midnight Mustang | Hours, Location &amp; Events</title>
+
+    <link rel="stylesheet" href="styles/mustang.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Standards checker must appear before the Accumulus script. -->
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <!-- Accumulus checker is the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
+         Class and id explanation: class="status" styles the open/closed banner, which scripts/mustang.js finds by id="open-status"
+         and recolors with status-open or status-closed. Each table row's data-day attribute (0 = Sunday) lets the script
+         add class="today" to the current day's row.
+         No span elements are used. -->
+
+    <main>
+
+        <h2>Hours, Location &amp; Events</h2>
+
+        <p id="open-status" class="status">Checking whether the shop is open&hellip;</p>
+
+        <p>
+            We open every evening at 7 PM and stay open late, so you can come by after work or class.
+            Weekend nights run later because that's when tournaments go long. Sundays are our night off.
+        </p>
+
+        <table>
+            <caption>Weekly schedule (Eastern Time)</caption>
+            <thead>
+                <tr><th scope="col">Night</th><th scope="col">Hours</th><th scope="col">In the lounge</th></tr>
+            </thead>
+            <tbody>
+                <tr data-day="1"><td>Monday</td><td>7:00 PM &ndash; 1:00 AM</td><td>Beginner lessons, 7:30 PM</td></tr>
+                <tr data-day="2"><td>Tuesday</td><td>7:00 PM &ndash; 1:00 AM</td><td>Open play</td></tr>
+                <tr data-day="3"><td>Wednesday</td><td>7:00 PM &ndash; 1:00 AM</td><td>Puzzle night</td></tr>
+                <tr data-day="4"><td>Thursday</td><td>7:00 PM &ndash; 1:00 AM</td><td>Open play</td></tr>
+                <tr data-day="5"><td>Friday</td><td>7:00 PM &ndash; 3:00 AM</td><td>Friday Blitz tournament, 9 PM</td></tr>
+                <tr data-day="6"><td>Saturday</td><td>7:00 PM &ndash; 3:00 AM</td><td>Checkmate &amp; Wax tournament, 8 PM</td></tr>
+                <tr data-day="0"><td>Sunday</td><td>Closed</td><td>&mdash;</td></tr>
+            </tbody>
+        </table>
+
+        <figure>
+            <img src="images/moon-clock.svg" alt="Illustration of a clock face with a crescent moon, showing late-night hours" width="400" height="400">
+            <figcaption>Our day starts when yours ends.</figcaption>
+        </figure>
+
+        <section>
+            <h3>Checkmate &amp; Wax</h3>
+            <p>
+                Every Saturday at 8 PM we run our signature tournament. Entry is $10, and the winner's car gets a free
+                Rook Ceramic Seal. Everyone who enters gets a free Black Square Tire Shine, win or lose.
+            </p>
+        </section>
+
+        <section>
+            <h3>Where to Find Us</h3>
+            <p>
+                We're at 415 Moonlight Avenue, just north of Uptown Charlotte, with free parking in front of the
+                lounge and a covered drop-off lane for the detail bay.
+            </p>
+            <figure>
+                <img src="images/location-map.svg" alt="Stylized map showing the Midnight Mustang shop at 415 Moonlight Avenue, north-east of Uptown Charlotte" width="640" height="400">
+                <figcaption>Just off North Tryon, between Uptown and NoDa.</figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/mustang.js"></script>
+
+</body>
+
+</html>

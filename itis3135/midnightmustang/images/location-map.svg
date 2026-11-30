@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <title>Stylized map showing the Midnight Mustang shop near Uptown Charlotte</title>
+  <rect width="640" height="400" fill="#0b1026"/>
+  <path d="M0 340 Q160 290 260 330 T520 310 T640 350" fill="none" stroke="#2a3570" stroke-width="18"/>
+  <g stroke="#1f2a5c" stroke-width="10" fill="none">
+    <line x1="0" y1="200" x2="640" y2="200"/><line x1="320" y1="0" x2="320" y2="400"/>
+    <line x1="60" y1="20" x2="580" y2="380"/><line x1="580" y1="20" x2="80" y2="380"/>
+  </g>
+  <g fill="#4cc9f0" font-family="Arial, sans-serif" font-size="13">
+    <text x="330" y="20">N Tryon St</text><text x="10" y="192">I-277</text><text x="520" y="40">I-85</text>
+  </g>
+  <rect x="240" y="150" width="60" height="40" fill="#141b3a" stroke="#e8ecf8" stroke-width="2"/>
+  <text x="270" y="210" font-family="Trebuchet MS, Arial, sans-serif" font-size="14" fill="#e8ecf8" text-anchor="middle">UPTOWN</text>
+  <path d="M400 150 C380 120 376 105 376 95 A24 24 0 0 1 424 95 C424 105 420 120 400 150 Z" fill="#f7c948"/>
+  <circle cx="400" cy="95" r="9" fill="#0b1026"/>
+  <text x="400" y="178" font-family="Trebuchet MS, Arial, sans-serif" font-size="18" font-weight="bold" fill="#f7c948" text-anchor="middle">MIDNIGHT MUSTANG</text>
+  <text x="400" y="198" font-family="Arial, sans-serif" font-size="13" fill="#e8ecf8" text-anchor="middle">415 Moonlight Ave</text>
+  <g fill="#e8ecf8" font-family="Arial, sans-serif" font-size="13">
+    <circle cx="470" cy="80" r="5"/><text x="470" y="68" text-anchor="middle">NoDa</text>
+    <circle cx="200" cy="290" r="5"/><text x="200" y="315" text-anchor="middle">South End</text>
+  </g>
+</svg>

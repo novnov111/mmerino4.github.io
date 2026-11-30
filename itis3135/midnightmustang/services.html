@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Midnight Mustang | Detailing Packages &amp; Lounge</title>
+
+    <link rel="stylesheet" href="styles/mustang.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Standards checker must appear before the Accumulus script. -->
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <!-- Accumulus checker is the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div data-include="components/header.html"></div>
+
+    <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
+         Class and id explanation: class="packages" lays the package list out as cards, class="price" highlights each price,
+         and class="quote-total" styles the live total (all in styles/mustang.css).
+         The ids on the quote form (quote-form, vehicle-size, quote-total, quote-details) pair labels with inputs
+         and let scripts/mustang.js read the choices and write the price.
+         No span elements are used. -->
+
+    <main>
+
+        <h2>Detailing Packages &amp; Lounge</h2>
+
+        <p>
+            Every package is named after a chess piece, and like the pieces, each one does a different job.
+            Start with a package, add any extras, and enjoy the lounge while we work. All prices are for a standard car;
+            SUVs, trucks, and vans cost a little more because there's more of them to clean.
+        </p>
+
+        <p>
+            Not sure where to start? The Knight Wash &amp; Wax is what most first-time customers pick, and the quote
+            builder at the bottom of this page shows your exact price as you choose.
+        </p>
+
+        <ul class="packages">
+            <li>
+                <h3>Pawn Rinse</h3>
+                <p>A quick hand wash and dry. Small, simple, and more useful than it looks.</p>
+                <p class="price">$35</p>
+            </li>
+            <li>
+                <h3>Knight Wash &amp; Wax</h3>
+                <p>Full hand wash, clay-bar touch-up, and a coat of carnauba wax that lasts about two months.</p>
+                <p class="price">$79</p>
+            </li>
+            <li>
+                <h3>Bishop Interior</h3>
+                <p>Vacuum, shampoo the carpets, wipe down every surface, and clean the inside of the glass.</p>
+                <p class="price">$99</p>
+            </li>
+            <li>
+                <h3>Queen&rsquo;s Full Detail</h3>
+                <p>The most powerful piece: everything in the Knight and the Bishop, plus tire and trim dressing.</p>
+                <p class="price">$179</p>
+            </li>
+            <li>
+                <h3>Rook Ceramic Seal</h3>
+                <p>A paint-correction polish followed by a ceramic coating that protects like a castle wall for up to a year.</p>
+                <p class="price">$299</p>
+            </li>
+            <li>
+                <h3>En Passant Moto Shine</h3>
+                <p>Hand wash, chrome polish, and wax for motorcycles, done carefully around every part.</p>
+                <p class="price">$69</p>
+            </li>
+        </ul>
+
+        <figure>
+            <img src="images/shine-car.svg" alt="Illustration of a freshly detailed car sparkling at night" width="640" height="320">
+            <figcaption>What your car looks like after a Queen&rsquo;s Full Detail.</figcaption>
+        </figure>
+
+        <section>
+            <h3>The Chess Lounge</h3>
+            <p>
+                The lounge has twelve boards, tournament clocks, a shelf of chess books, and hot coffee and cocoa.
+                It's free for anyone with a car in the detail bay. Everyone else can grab a lounge pass at the front desk.
+            </p>
+            <figure>
+                <img src="images/chess.svg" alt="Illustration of a chessboard with a gold knight piece under a crescent moon" width="480" height="360">
+                <figcaption>Twelve boards, always set up and ready.</figcaption>
+            </figure>
+            <ul>
+                <li><strong>Lounge pass:</strong> free with any detail, or $5 for the night.</li>
+                <li><strong>Beginner lessons:</strong> Monday nights, free with any detail.</li>
+                <li><strong>Tournaments:</strong> Friday Blitz and Saturday&rsquo;s Checkmate &amp; Wax. See <a href="hours.html">weekly events</a>.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Build Your Quote</h3>
+            <p>Choose your vehicle, a package, and any extras. The price updates as you go.</p>
+
+            <form id="quote-form">
+                <fieldset>
+                    <legend>Your vehicle</legend>
+                    <label for="vehicle-size">Vehicle size</label>
+                    <select id="vehicle-size" name="vehicleSize">
+                        <option value="1" data-phrase="a car or motorcycle">Car or motorcycle</option>
+                        <option value="1.25" data-phrase="an SUV or pickup truck">SUV or pickup truck</option>
+                        <option value="1.5" data-phrase="a minivan or full-size van">Minivan or full-size van</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Package</legend>
+                    <label><input type="radio" name="package" value="35" data-label="Pawn Rinse"> Pawn Rinse ($35)</label>
+                    <label><input type="radio" name="package" value="79" data-label="Knight Wash &amp; Wax" checked> Knight Wash &amp; Wax ($79)</label>
+                    <label><input type="radio" name="package" value="99" data-label="Bishop Interior"> Bishop Interior ($99)</label>
+                    <label><input type="radio" name="package" value="179" data-label="Queen&rsquo;s Full Detail"> Queen&rsquo;s Full Detail ($179)</label>
+                    <label><input type="radio" name="package" value="299" data-label="Rook Ceramic Seal"> Rook Ceramic Seal ($299)</label>
+                    <label><input type="radio" name="package" value="69" data-label="En Passant Moto Shine"> En Passant Moto Shine ($69)</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Extras</legend>
+                    <label><input type="checkbox" name="extra" value="25" data-label="Pet Hair Checkmate"> Pet Hair Checkmate (+$25)</label>
+                    <label><input type="checkbox" name="extra" value="40" data-label="Headlight Restore"> Headlight Restore (+$40)</label>
+                    <label><input type="checkbox" name="extra" value="15" data-label="Black Square Tire Shine"> Black Square Tire Shine (+$15)</label>
+                    <label><input type="checkbox" name="extra" value="30" data-label="Odor Stalemate"> Odor Stalemate (+$30)</label>
+                    <label><input type="checkbox" name="extra" value="10" data-label="Tournament Entry"> Tournament Entry (+$10)</label>
+                </fieldset>
+            </form>
+
+            <p id="quote-total" class="quote-total">Estimated total: $79</p>
+            <p id="quote-details" class="controls">Knight Wash &amp; Wax for a car or motorcycle.</p>
+        </section>
+
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="../scripts/HTMLInclude.min.js"></script>
+    <script src="scripts/mustang.js"></script>
+
+</body>
+
+</html>

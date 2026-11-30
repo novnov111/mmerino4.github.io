@@ -24,7 +24,7 @@
     <!-- Div explanation: the two divs are include slots that HTMLInclude replaces with the shared header and footer.
          Class and id explanation: class="controls" centers the submit button and class="confirmation" styles the
          booking summary (styles/mustang.css). The form ids pair each label with its input and let scripts/mustang.js
-         build the time slots for the chosen night (booking-date, booking-time, booking-note) and show the summary
+         build the drop-off times for the chosen night (booking-date, booking-time, booking-note) and show the summary
          in id="booking-confirmation" after the form is sent.
          No span elements are used. -->
 
@@ -33,18 +33,18 @@
         <h2>Book Your Detail</h2>
 
         <p>
-            Booking takes about a minute. Tell us who you are, what you drive, and which night works for you,
-            and we'll text you to confirm. You don't need to be awake when we arrive. Just make sure the car is somewhere we can reach.
+            Booking takes about a minute. Tell us who you are, what you drive, and when you'll drop it off,
+            and we'll have a bay ready. While you're at it, reserve a board in the lounge or sign up for a tournament.
         </p>
 
         <p>
-            Start times depend on the night: we take bookings until two hours before closing so every car gets
+            Drop-off times depend on the night: we take cars until two hours before closing so every detail gets
             the time it needs. Sunday is our night off, so it can't be picked.
         </p>
 
         <figure>
             <img src="images/calendar.svg" alt="Illustration of a calendar page with one night circled for a booking" width="400" height="360">
-            <figcaption>Pick a night, and we'll handle the rest.</figcaption>
+            <figcaption>Pick a night, and we'll have a bay and a board waiting.</figcaption>
         </figure>
 
         <form id="booking-form">
@@ -53,7 +53,7 @@
                 <label for="customer-name">Name</label>
                 <input type="text" id="customer-name" name="customerName" required>
 
-                <label for="customer-phone">Phone (for your confirmation text)</label>
+                <label for="customer-phone">Phone (we text you when your car is ready)</label>
                 <input type="tel" id="customer-phone" name="customerPhone" placeholder="704-555-0123" required>
 
                 <label for="customer-email">Email</label>
@@ -67,28 +67,36 @@
 
                 <label for="booking-package">Package</label>
                 <select id="booking-package" name="bookingPackage">
-                    <option>Moonlight Rinse</option>
-                    <option selected>Midnight Wash &amp; Wax</option>
-                    <option>Eclipse Interior</option>
-                    <option>Full Moon Detail</option>
-                    <option>Starlight Ceramic Seal</option>
-                    <option>Night Rider Motorcycle Shine</option>
+                    <option>Pawn Rinse</option>
+                    <option selected>Knight Wash &amp; Wax</option>
+                    <option>Bishop Interior</option>
+                    <option>Queen&rsquo;s Full Detail</option>
+                    <option>Rook Ceramic Seal</option>
+                    <option>En Passant Moto Shine</option>
                 </select>
             </fieldset>
 
             <fieldset>
-                <legend>When and where</legend>
+                <legend>When</legend>
                 <label for="booking-date">Night</label>
                 <input type="date" id="booking-date" name="bookingDate" required>
 
-                <label for="booking-time">Start time</label>
+                <label for="booking-time">Drop-off time</label>
                 <select id="booking-time" name="bookingTime" required>
                     <option value="">Pick a night first</option>
                 </select>
-                <p id="booking-note">Choose a night to see open start times.</p>
+                <p id="booking-note">Choose a night to see open drop-off times.</p>
+            </fieldset>
 
-                <label for="booking-address">Where the car will be parked</label>
-                <input type="text" id="booking-address" name="bookingAddress" placeholder="Street address" required>
+            <fieldset>
+                <legend>In the lounge</legend>
+                <label for="lounge-plan">While you wait</label>
+                <select id="lounge-plan" name="loungePlan">
+                    <option>Just relax in the lounge</option>
+                    <option>Reserve a board for open play</option>
+                    <option>Beginner lesson (Mondays)</option>
+                    <option>Enter that night's tournament (Fri/Sat, +$10)</option>
+                </select>
 
                 <label for="booking-notes">Anything we should know? (optional)</label>
                 <textarea id="booking-notes" name="bookingNotes" rows="3" cols="40"></textarea>
@@ -98,27 +106,27 @@
         </form>
 
         <section id="booking-confirmation" class="confirmation" hidden>
-            <h3>You're on the Schedule!</h3>
+            <h3>You're on the Board!</h3>
             <p id="confirmation-text">Your booking details will appear here.</p>
         </section>
 
         <section>
             <h3>Questions We Hear a Lot</h3>
             <details>
-                <summary>Do I need to be home?</summary>
-                <p>No. For exterior packages we never need your keys. For interior work, you can leave the car unlocked or use a lockbox.</p>
+                <summary>Do I have to stay while my car is detailed?</summary>
+                <p>No. You're welcome to leave and come back. We'll text you when it's ready. But the lounge is free, so why not stay for a game?</p>
             </details>
             <details>
-                <summary>What if it rains?</summary>
-                <p>We'll text you by 5 PM to move your booking to the next dry night at no charge.</p>
+                <summary>I've never played chess. Can I still use the lounge?</summary>
+                <p>Absolutely. Monday nights are beginner lessons, and the regulars are always happy to teach a new player.</p>
             </details>
             <details>
-                <summary>Will the lights bother my neighbors?</summary>
-                <p>Our work lights point down at the car, and every tool we use is battery powered and quiet.</p>
+                <summary>What if my tournament runs longer than my detail?</summary>
+                <p>Your car stays safely in our covered lot until you're done. Finish your game!</p>
             </details>
             <details>
                 <summary>How do I pay?</summary>
-                <p>We send a payment link with your morning photo report, so you only pay once you've seen the result.</p>
+                <p>Pay at the front desk when you pick up your car, after you've seen the result.</p>
             </details>
         </section>
 

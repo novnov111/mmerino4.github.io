@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <title>The Midnight Mustang detail shop and chess lounge at night</title>
+  <rect width="640" height="360" fill="#070b1c"/>
+  <circle cx="560" cy="60" r="34" fill="#f7c948"/>
+  <circle cx="574" cy="50" r="31" fill="#070b1c"/>
+  <g fill="#e8ecf8"><circle cx="40" cy="30" r="2"/><circle cx="160" cy="50" r="1.5"/><circle cx="300" cy="22" r="2"/><circle cx="460" cy="40" r="1.5"/><circle cx="620" cy="120" r="1.5"/></g>
+  <rect y="300" width="640" height="60" fill="#141b3a"/>
+  <rect x="40" y="110" width="560" height="190" fill="#1f2a5c" stroke="#4cc9f0" stroke-width="4"/>
+  <rect x="40" y="80" width="560" height="40" fill="#141b3a" stroke="#4cc9f0" stroke-width="4"/>
+  <text x="320" y="108" font-family="Trebuchet MS, Arial, sans-serif" font-size="22" font-weight="bold" fill="#f7c948" text-anchor="middle">MIDNIGHT MUSTANG</text>
+  <rect x="70" y="140" width="250" height="160" fill="#0b1026" stroke="#e8ecf8" stroke-width="3"/>
+  <g stroke="#2a3570" stroke-width="2"><line x1="70" y1="180" x2="320" y2="180"/><line x1="70" y1="220" x2="320" y2="220"/><line x1="70" y1="260" x2="320" y2="260"/></g>
+  <path d="M90 300 L102 268 Q112 260 136 258 L170 232 Q182 225 205 225 L255 225 Q275 225 290 240 L305 258 Q318 262 318 280 L318 300 Z" fill="#141b3a" stroke="#4cc9f0" stroke-width="3"/>
+  <circle cx="135" cy="300" r="15" fill="#0b1026" stroke="#e8ecf8" stroke-width="4"/>
+  <circle cx="275" cy="300" r="15" fill="#0b1026" stroke="#e8ecf8" stroke-width="4"/>
+  <g fill="#f7c948"><path d="M200 160 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/><path d="M270 190 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/></g>
+  <rect x="360" y="140" width="210" height="110" fill="#f7c948" opacity="0.9"/>
+  <g fill="#0b1026">
+    <rect x="380" y="200" width="70" height="8"/><rect x="480" y="200" width="70" height="8"/>
+    <rect x="395" y="208" width="6" height="40"/><rect x="430" y="208" width="6" height="40"/>
+    <rect x="495" y="208" width="6" height="40"/><rect x="530" y="208" width="6" height="40"/>
+  </g>
+  <g fill="#e8ecf8" stroke="#0b1026" stroke-width="1">
+    <rect x="385" y="190" width="10" height="10"/><rect x="395" y="190" width="10" height="10" fill="#0b1026"/><rect x="405" y="190" width="10" height="10"/><rect x="415" y="190" width="10" height="10" fill="#0b1026"/>
+    <rect x="485" y="190" width="10" height="10"/><rect x="495" y="190" width="10" height="10" fill="#0b1026"/><rect x="505" y="190" width="10" height="10"/><rect x="515" y="190" width="10" height="10" fill="#0b1026"/>
+  </g>
+  <text x="465" y="168" font-family="Trebuchet MS, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0b1026" text-anchor="middle">CHESS LOUNGE</text>
+  <rect x="440" y="255" width="50" height="45" fill="#0b1026" stroke="#e8ecf8" stroke-width="3"/>
+  <text x="320" y="345" font-family="Trebuchet MS, Arial, sans-serif" font-size="15" fill="#4cc9f0" text-anchor="middle">DETAIL BAY  ·  OPEN NIGHTLY 7 PM</text>
+</svg>
